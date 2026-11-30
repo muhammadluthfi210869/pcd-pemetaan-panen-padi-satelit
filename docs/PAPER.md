@@ -93,7 +93,7 @@ Pada kasus deteksi puso (banjir atau kekeringan), sistem otomatis membatalkan al
 ### 2.6 Diagram Alur Kerja Sistem (Workflow Architecture)
 Gambar 3 merangkum arsitektur alur kerja (*workflow*) komprehensif sistem Pengolahan Citra Digital dua fase yang diusulkan dalam gaya monokrom akademik formal (hitam-putih/grayscale).
 
-![Gambar 3](results/diagram_workflow_sistem.png)  
+![Gambar 3](../results/diagram_workflow_sistem.png)  
 *Gambar 3. Diagram alur kerja (workflow) komprehensif arsitektur sistem Pengolahan Citra Digital multi-temporal dua fase dalam format hitam-putih akademik standar publikasi.*
 
 ---
@@ -103,10 +103,10 @@ Gambar 3 merangkum arsitektur alur kerja (*workflow*) komprehensif sistem Pengol
 ### 3.1 Pembuktian Visual Eliminasi Lumpur dan Genangan Air Satelit Zoom 18
 Kurva histogram kanal $V$ menunjukkan pemisahan alami kontinu antara lumpur basah/air (puncak pada $V \sim 34$) dan kanopi padi (puncak pada $V \sim 95$).
 
-![Gambar 1](results/pembuktian_zoom_lumpur_silau.png)  
+![Gambar 1](../results/pembuktian_zoom_lumpur_silau.png)  
 *Gambar 1. Investigasi mikro zoom-in dan kurva distribusi intensitas kanal V membuktikan pemisahan tegas antara lumpur basah alami ($V \le 65$) dan kanopi padi ($V > 65$) pada citra satelit murni Zoom 18.*
 
-![Gambar 2](results/pembuktian_masking_lumpur_air.png)  
+![Gambar 2](../results/pembuktian_masking_lumpur_air.png)  
 *Gambar 2. Dekomposisi 4-panel Soil and Water Masking pada satelit murni Zoom 18 dalam visualisasi biner hitam-putih memperlihatkan eliminasi sempurna lumpur bajakan dan air tergenang.*
 
 ### 3.2 Analisis Kuantitatif & Studi Ablasi (Metode Usulan vs Paper Bellis / ExG)
@@ -124,19 +124,19 @@ Kurva histogram kanal $V$ menunjukkan pemisahan alami kontinu antara lumpur basa
 | **False Positive (FP)** | 14 petak (Fatal Banjir) | **0 petak (Nol Kesalahan)** | **-14 petak tuntas** |
 | **False Negative (FN)** | 20 petak (Padi Kuning) | **0 petak (Nol Kesalahan)** | **-20 petak tuntas** |
 
-![Gambar 4](results/ablation_metrics_chart.png)  
+![Gambar 4](../results/ablation_metrics_chart.png)  
 *Gambar 4. Grafik perbandingan metrik kinerja kuantitatif dan confusion matrix antara metode baseline ExG versus metode usulan dalam format monokrom akademik.*
 
 ### 3.3 Analisis Studi Kasus Lapangan
 Tiga skenario utama persawahan Jawa Barat diuji secara komparatif:
 
-![Gambar 5](results/sample_sukses_panen.png)  
+![Gambar 5](../results/sample_sukses_panen.png)  
 *Gambar 5. Studi Kasus Sukses Panen (Karawang Cibuaya): Penurunan tajuk kanopi dari fase pra-panen ke pasca-panen terdeteksi sempurna sebagai panen normal.*
 
-![Gambar 6](results/sample_gagal_banjir.png)  
+![Gambar 6](../results/sample_gagal_banjir.png)  
 *Gambar 6. Studi Kasus Gagal Panen Akibat Banjir (Karawang Rawamerta): Genangan air banjir keruh masif terisolasi tepat sebagai GAGAL_BANJIR, mengeliminasi False Positive fatal pada metode ExG.*
 
-![Gambar 7](results/sample_gagal_kekeringan.png)  
+![Gambar 7](../results/sample_gagal_kekeringan.png)  
 *Gambar 7. Studi Kasus Gagal Panen Akibat Kekeringan (Indramayu Losarang): Hamparan tanah merekah pucat tanpa air terklasifikasi presisi sebagai GAGAL_KEKERINGAN.*
 
 ### 3.4 Evaluasi Kebutuhan Logistik dan Estimasi Tonase Panen Lapangan

@@ -1,0 +1,10 @@
+opencv-python>=4.8
+numpy
+matplotlib
+pillow
+fastapi>=0.100
+uvicorn
+jinja2
+python-multipart
+# only needed for the paper generator scripts in src/
+python-docx

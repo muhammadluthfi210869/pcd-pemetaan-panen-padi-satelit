@@ -23,6 +23,8 @@ app = FastAPI(
 )
 
 # Mount direktori static, dataset, results, dan semua_dataset_gambar
+# Git tidak menyimpan folder kosong, jadi static/ dibuat saat start agar clone baru tidak gagal.
+os.makedirs(os.path.join(BASE_DIR, "static"), exist_ok=True)
 app.mount("/static", StaticFiles(directory=os.path.join(BASE_DIR, "static")), name="static")
 app.mount("/dataset", StaticFiles(directory=os.path.join(BASE_DIR, "dataset")), name="dataset")
 app.mount("/results", StaticFiles(directory=os.path.join(BASE_DIR, "results")), name="results")
